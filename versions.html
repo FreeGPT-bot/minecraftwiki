@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineWiki - Версии Minecraft</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #3b8526;
+            color: white;
+            padding: 15px 0;
+
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            gap: 10px;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        .logo-img {
+            height: 50px;
+            width: auto;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+        
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 20px;
+        }
+        
+        main {
+            flex: 1;
+            background: white;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2a5c1e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #3b8526;
+            margin: 20px 0 10px;
+        }
+        
+        .versions {
+            margin: 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .version-card {
+            background: white;
+        }
+        
+        .version-header {
+            background: #3b8526;
+            color: white;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .sidebar-section h3 {
+            background: #2a5c1e;
+            color: white;
+            padding: 12px 15px;
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        
+        footer {
+            background: #333;
+            color: white;
+            margin-top: 30px;
+            padding: 30px 0 20px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-section {
+            min-width: 200px;
+        }
+        
+        .footer-section h4 {
+            color: #5aab46;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            color: #5aab46;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <img src="j.png" class="logo-img">
+                <div class="logo">MineWiki</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="versions.html"><i class="fas fa-code-branch"></i> Версии</a></li>
+                    <li><a href="blocks.html"><i class="fas fa-cube"></i> Блоки</a></li>
+                    <li><a href="mobs.html"><i class="fas fa-dragon"></i> Мобы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <h1>Версии Minecraft</h1>
+            
+            <p>Игра постоянно обновляется. Вот три основные версии:</p>
+            
+            <div class="versions">
+                <div class="version-card">
+                    <div class="version-header">The Aquatic Update (1.13)</div>
+                    <div class="version-content">
+                        <p>Обновление океанов 2018 года.</p>
+                        <ul>
+                            <li>Новые подводные биомы</li>
+                            <li>Дельфины и черепахи</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="version-card">
+                    <div class="version-header">Buzzy Bees (1.15)</div>
+                    <div class="version-content">
+                        <p>Обновление пчел 2019 года.</p>
+                        <ul>
+                            <li>Пчелы и ульи</li>
+                            <li>Мед и соты</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="version-card">
+                    <div class="version-header">Caves & Cliffs (1.17-1.18)</div>
+                    <div class="version-content">
+                        <p>Большое обновление 2021 года.</p>
+                        <ul>
+                            <li>Новые пещеры</li>
+                            <li>Горные биомы</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside>
+            <div class="sidebar-section">
+                <h3>Последние версии</h3>
+                <div>
+                    <ul class="footer-links">
+                        <li>1.20 - Trails & Tales</li>
+                        <li>1.19 - The Wild Update</li>
+                        <li>1.18 - Caves & Cliffs</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Факт о версиях</h3>
+                <div>
+                    <p>Версия Beta 1.8 добавила голод, опыт и крепости.</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>MineWiki</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О проекте</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="versions.html">Версии</a></li>
+                    <li><a href="blocks.html">Блоки</a></li>
+                    <li><a href="mobs.html">Мобы</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>MineWiki.</p>
+        </div>
+    </footer>
+</body>
+</html>

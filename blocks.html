@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineWiki - Блоки Minecraft</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #2a5c1e;
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #5aab46;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 20px;
+        }
+        
+        main {
+            flex: 1;
+            background: white;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2a5c1e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #3b8526;
+            margin: 20px 0 10px;
+        }
+        
+        .blocks-grid {
+            margin: 20px 0;
+        }
+        
+        .block-item {
+            background: white;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .block-icon {
+            width: 50px;
+            height: 50px;
+            background: #f5f1e8;
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+        }
+        
+        .sidebar-section h3 {
+            background: #2a5c1e;
+            color: white;
+            padding: 8px 10px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            margin-top: 30px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0;
+            padding: 0 20px;
+        }
+        
+        .footer-section {
+            min-width: 200px;
+        }
+        
+        .footer-section h4 {
+            color: #5aab46;
+            margin-bottom: 15px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+        }
+        
+        .copyright {
+            text-align: center;
+            color: #aaa;
+            font-size: 14px;
+        }
+            
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <img src="j.png" class="logo-icon">
+                <div class="logo">MineWiki</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="versions.html"><i class="fas fa-code-branch"></i> Версии</a></li>
+                    <li><a href="blocks.html"><i class="fas fa-cube"></i> Блоки</a></li>
+                    <li><a href="mobs.html"><i class="fas fa-dragon"></i> Мобы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <h1>Блоки Minecraft</h1>
+            
+            <p>В игре более 800 различных блоков.</p>
+            
+            <h2>Строительные блоки</h2>
+            
+            <div class="blocks-grid">
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-square"></i></div>
+                    <h3>Камень</h3>
+                    <p>Основной блок</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=415c0006706b8f77af782506bb504cb9904a4345-9044919-images-thumbs&n=13" alt="">
+                </div>
+                
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-tree"></i></div>
+                    <h3>Дерево</h3>
+                    <p>Разные породы</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=79c38393a9220ed60bd56338d83f9c8faefa548a-7015783-images-thumbs&n=13" alt="">
+                </div>
+                
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-cube"></i></div>
+                    <h3>Кирпич</h3>
+                    <p>Прочный материал</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=86e21c5adbff14f6a6dd9819766923ec-4077679-images-thumbs&n=13" alt="">
+                </div>
+                
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Алмазный блок</h3>
+                    <p>Декоративный блок</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=806f8b3dc7fcf6267ab77b062ab64f9e397d72c7-16479369-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <h2>Функциональные блоки</h2>
+            
+            <div class="blocks-grid">
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Печь</h3>
+                    <p>Для плавки</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=940ef2dc74e465e5d3f4a730ddf0f41c08901667-8373849-images-thumbs&n=13" alt="">
+                </div>
+                
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-box"></i></div>
+                    <h3>Сундук</h3>
+                    <p>Хранит предметы</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=ee14a826ab430b363bb7a6f8b41f852502943c9f-5132491-images-thumbs&n=13" alt="">
+                </div>
+                
+                <div class="block-item">
+                    <div class="block-icon"><i class="fas fa-bed"></i></div>
+                    <h3>Кровать</h3>
+                    <p>Для сна</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=33a69123768b4a528af58709bc97e89e32c6b337-5268266-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+        </main>
+
+        <aside>
+            <div class="sidebar-section">
+                <h3>Категории блоков</h3>
+                <ul class="footer-links">
+                    <li>Строительные</li>
+                    <li>Декоративные</li>
+                    <li>Функциональные</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Факт о блоках</h3>
+                <p>Самый редкий блок — блок драконьего яйца.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>MineWiki</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О проекте</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="versions.html">Версии</a></li>
+                    <li><a href="blocks.html">Блоки</a></li>
+                    <li><a href="mobs.html">Мобы</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>MineWiki.</p>
+        </div>
+    </footer>
+</body>
+</html>

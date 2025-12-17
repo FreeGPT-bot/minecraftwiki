@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineWiki - Главная</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #2a5c1e;
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            align-items: center;
+        }
+        
+        .logo-container {
+            text-decoration: none;
+            color: white;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+.logo-icon {
+    width: 200px;
+    height: 200px;
+    background-image: url('image.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+        
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        
+        main {
+            background: white;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2a5c1e;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            color: #3b8526;
+            margin: 20px 0 10px;
+        }
+        
+        
+        .version-card {
+            min-width: 250px;
+            background: white;
+        }
+        
+        .version-header {
+            background: #3b8526;
+            color: white;
+            padding: 10px 15px;
+            font-weight: bold;
+        }
+        
+        .sidebar-section h3 {
+            background: #2a5c1e;
+            color: white;
+            padding: 8px 10px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            margin-top: 30px;
+            padding: 30px 0 20px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .footer-section h4 {
+            color: #5aab46;
+            margin-bottom: 15px;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            color: #aaa;
+            font-size: 14px;
+        }    
+            
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-icon"></div>
+                <div class="logo">MineWiki</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="versions.html"><i class="fas fa-code-branch"></i> Версии</a></li>
+                    <li><a href="blocks.html"><i class="fas fa-cube"></i> Блоки</a></li>
+                    <li><a href="mobs.html"><i class="fas fa-dragon"></i> Мобы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <h1>Добро пожаловать в MineWiki</h1>
+            
+            <div class="intro">
+                <p><strong>MineWiki</strong> — энциклопедия по Minecraft</p>
+            </div>
+            
+            <h2>Что такое Minecraft?</h2>
+            <p>Minecraft — это игра в жанре песочницы, где вы можете строить, исследовать и выживать.</p>
+            <p>Геймплей</p>
+            
+      <iframe
+        width="720"
+        height="405"
+        src="https://rutube.ru/play/embed/13a801d6b006658d3c341dd4802842be"
+        style="border: none;"
+        allow="clipboard-write; autoplay"
+        allowFullScreen
+      ></iframe>
+    
+            
+            <h2>Основные разделы</h2>
+            <div class="versions">
+                <div class="version-card">
+                    <div class="version-header">Версии</div>
+                    <div class="version-content">
+                        <p>История обновлений игры.</p>
+                        <a href="versions.html">Подробнее</a>
+                        <img src="https://avatars.mds.yandex.net/i?id=adde37d4e43d275b92ceb8d6e06ab361f297866c-4914317-images-thumbs&n=13" alt="">
+                    </div>
+                </div>
+                
+                <div class="version-card">
+                    <div class="version-header">Блоки</div>
+                    <div class="version-content">
+                        <p>Все блоки игры и их свойства.</p>
+                        <a href="blocks.html">Подробнее</a>
+                        <img src="https://avatars.mds.yandex.net/i?id=258106af1d3e43c0b0db5dee82b4fb8b29c8fa7c-5258118-images-thumbs&n=13" alt="">
+                    </div>
+                </div>
+                
+                <div class="version-card">
+                    <div class="version-header">Мобы</div>
+                    <div class="version-content">
+                        <p>Существа, населяющие мир.</p>
+                        <a href="mobs.html">Подробнее</a>
+                        <img src="https://i.pinimg.com/originals/4a/55/20/4a55203ded73ec9efc4c054c1e47ca1d.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>MineWiki</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="versions.html">Версии</a></li>
+                    <li><a href="blocks.html">Блоки</a></li>
+                    <li><a href="mobs.html">Мобы</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>MineWiki.</p>
+        </div>
+    </footer>
+</body>
+</html>

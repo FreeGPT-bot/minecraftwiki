@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineWiki - Мобы Minecraft</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #2a5c1e;
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0;
+            padding: 0 20px;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #5aab46;
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 20px;
+        }
+        
+        main {
+            flex: 1;
+            background: white;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2a5c1e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #3b8526;
+            margin: 20px 0 10px;
+        }
+        
+        .mob-item {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .mob-icon {
+            width: 60px;
+            height: 60px;
+            background: #f5f1e8;
+            margin-right: 15px;
+            display: flex;
+            font-size: 24px;
+        }
+        
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        
+        .sidebar-section h3 {
+            background: #2a5c1e;
+            color: white;
+            padding: 8px 10px;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            margin-top: 30px;
+            padding: 30px 0 20px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 30px;
+        }
+        
+        
+        .footer-links a {
+            color: #ddd;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <img src="j.png" class="logo-icon">
+                <div class="logo">MineWiki</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="versions.html"><i class="fas fa-code-branch"></i> Версии</a></li>
+                    <li><a href="blocks.html"><i class="fas fa-cube"></i> Блоки</a></li>
+                    <li><a href="mobs.html"><i class="fas fa-dragon"></i> Мобы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <h1>Мобы Minecraft</h1>
+            
+            <p>Мобы — это существа, которые живут в мире игры.</p>
+            
+            <h2>Дружелюбные мобы</h2>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-cow"></i></div>
+                <div>
+                    <h3>Корова</h3>
+                    <p>Даёт молоко, кожу и говядину.</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=0419783ef6e778eb5e3e4d7c32159f04390843be-11512952-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-pig"></i></div>
+                <div>
+                    <h3>Свинья</h3>
+                    <p>Даёт свинину. Можно оседлать.</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=1e340e0f12500577445970fd56a337e50a9762ac-5501647-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-sheep"></i></div>
+                <div>
+                    <h3>Овца</h3>
+                    <p>Даёт шерсть. Можно стричь.</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=7cf091c57dd76e45b1e19d6a4a1a8a5754f09ef9-4535989-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <h2>Враждебные мобы</h2>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-skull"></i></div>
+                <div>
+                    <h3>Зомби</h3>
+                    <p>Появляется ночью. Атакует игрока.</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=452d9d5b6f7c1b99333169756d5916652a75bf1f-8175999-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-spider"></i></div>
+                <div>
+                    <h3>Паук</h3>
+                    <p>Может карабкаться по стенам.</p>
+                    <img src="https://avatars.mds.yandex.net/i?id=460ea7b3c459635ee38baa1243d19149d6a74cbf-9106782-images-thumbs&n=13" alt="">
+                </div>
+            </div>
+            
+            <div class="mob-item">
+                <div class="mob-icon"><i class="fas fa-bolt"></i></div>
+                <div>
+                    <h3>Крипер</h3>
+                    <p>Тихо подкрадывается и взрывается.</p>
+                    <img src="https://avatars.mds.yandex.net/get-entity_search/2079849/1170222826/SUx182" alt="">
+                </div>
+            </div>
+        </main>
+
+        <aside>
+            <div class="sidebar-section">
+                <h3>Типы мобов</h3>
+                <ul class="footer-links">
+                    <li>Дружелюбные</li>
+                    <li>Враждебные</li>
+                    <li>Нейтральные</li>
+                    <li>Приручаемые</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Факт о мобах</h3>
+                <p>Первым мобом в игре был крипер.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>MineWiki</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О проекте</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="versions.html">Версии</a></li>
+                    <li><a href="blocks.html">Блоки</a></li>
+                    <li><a href="mobs.html">Мобы</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>MineWiki.</p>
+        </div>
+    </footer>
+</body>
+</html>
